@@ -1,0 +1,1 @@
+# app-lotteria-spec
